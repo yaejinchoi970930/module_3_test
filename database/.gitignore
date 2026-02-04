@@ -1,0 +1,13 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Database backups
+*.db.bak
+*.backup
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
